@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhruv Vaidya – Portfolio</title>
+
+<style>
+:root{
+  --pri:#00e0ff; --pri2:#26a4ff; --text:#d9ecff; --bg:#020712;
+  --glass:rgba(255,255,255,0.05); --radius:18px; --shadow:0 0 35px #00e0ff55; --sub:#8ba3c8;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins, sans-serif;}
+body{
+  background:radial-gradient(circle at top,#03203f,#000814,#000410);
+  color:var(--text);overflow-x:hidden;
+}
+
+.blob{
+  position:fixed;border-radius:50%;filter:blur(90px);opacity:.55;
+  animation:move 10s infinite alternate ease-in-out;
+}
+.blob:nth-child(1){width:360px;height:360px;background:#00e0ff66;top:-6%;left:-8%;}
+.blob:nth-child(2){width:290px;height:290px;background:#0099ff88;bottom:-4%;right:-10%;animation-delay:1.6s;}
+@keyframes move{from{transform:translateY(0);}to{transform:translateY(-40px) scale(1.05);}}
+
+/* NAVBAR */
+nav{
+  width:100%;padding:18px 42px;display:flex;justify-content:space-between;
+  align-items:center;position:fixed;top:0;z-index:999;background:rgba(0,0,0,0.3);
+  backdrop-filter:blur(14px);border-bottom:1px solid #00e0ff22;
+}
+nav h2{color:var(--pri);font-size:24px;}
+nav a{
+  margin-left:22px;color:var(--sub);text-decoration:none;font-size:15px;transition:.3s;
+}
+nav a:hover{color:var(--pri);}
+
+/* HERO */
+.hero{
+  padding-top:130px;text-align:center;padding-bottom:80px;animation:fadeUp .7s ease-out;
+}
+.hero h1{font-size:42px;font-weight:600;}
+.hero span{color:var(--pri);}
+.hero p{max-width:650px;margin:auto;font-size:17px;margin-top:12px;color:var(--sub);}
+
+.btn{
+  display:inline-block;margin-top:26px;padding:12px 25px;border-radius:12px;
+  background:linear-gradient(120deg,var(--pri),var(--pri2));color:#002232;
+  font-weight:600;font-size:15px;text-decoration:none;box-shadow:var(--shadow);
+  transition:.3s;
+}
+.btn:hover{transform:scale(1.06);opacity:.9;}
+
+/* Content Blocks */
+.section{width:92%;max-width:950px;margin:50px auto;}
+.title{font-size:26px;color:var(--pri);margin-bottom:10px;}
+.box{
+  background:var(--glass);backdrop-filter:blur(20px);
+  border-radius:var(--radius);padding:26px;margin-top:14px;
+  line-height:1.75;border:1px solid #00e0ff22;
+}
+
+/* CATEGORY BOXES */
+.stack-grid{display:grid;gap:24px;margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+.stack-card{
+  padding:22px;border-radius:var(--radius);background:#061324;border:1px solid #0b2e4f;
+  text-align:center;transition:.35s;
+}
+.stack-card:hover{border-color:var(--pri);box-shadow:var(--shadow);transform:translateY(-7px);}
+.stack-card h3{margin-bottom:6px;color:var(--pri);}
+.stack-card a{
+  display:inline-block;margin-top:12px;font-weight:600;color:var(--pri);
+  border-bottom:1px solid transparent;text-decoration:none;
+}
+.stack-card a:hover{border-bottom:1px solid var(--pri);}
+
+/* CONTACT */
+.contact{text-align:center;margin-top:60px;}
+.contact input,.contact textarea{
+  width:90%;max-width:550px;padding:14px;margin-top:10px;border:none;
+  background:#0d1a2e;color:white;border-radius:10px;font-size:15px;
+}
+textarea{height:120px;}
+button{
+  margin-top:18px;padding:11px 26px;border:none;border-radius:10px;font-size:16px;
+  background:var(--pri);color:#00111b;font-weight:600;cursor:pointer;
+}
+button:hover{transform:scale(1.09);}
+
+/* SOCIAL BUTTONS */
+.social{margin-top:22px;}
+.social a{
+  margin:6px;display:inline-block;padding:8px 14px;border-radius:8px;
+  background:#00e0ff1f;border:1px solid var(--pri);color:var(--pri);font-weight:600;
+  text-decoration:none;transition:.3s;
+}
+.social a:hover{background:var(--pri);color:#00111b;transform:scale(1.05);}
+
+footer{text-align:center;padding:30px;color:var(--sub);margin-top:60px;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+
+@media(max-width:650px){.hero h1{font-size:32px;}}
+/* FIX SECTION CLICK POSITION CUT-OFF */
+section {
+  scroll-margin-top: 120px;   /* pushes section downward to align properly */
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Better alignment for project-card button area */
+#stacks {
+  padding-top: 40px;
+  padding-bottom: 60px;
+}
+.stack-grid { 
+  margin-bottom: 10px;
+}
+
+/* Improves click-flow + centers target area visually */
+.hero a.btn {
+  margin-top: 30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="blob"></div><div class="blob"></div>
+
+<nav>
+<h2>Dhruv Vaidya</h2>
+<div>
+ <a href="#about">About</a>
+ <a href="#education">Education</a>
+ <a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Hello, I'm <span>Dhruv</span> 👋</h1>
+<p>Full-Stack Developer (MERN) • Java Backend Engineer • Data Analyst & ML Enthusiast</p>
+
+<!-- <div class="social">
+<a href="https://www.linkedin.com/in/dhruvvaidya835" target="_blank">LinkedIn ↗</a>
+<a href="https://github.com/dhruvvaidya835" target="_blank">GitHub ↗</a>
+</div> -->
+
+<a class="btn" href="#stacks">Explore My Work ↓</a>
+</section>
+
+<section class="section" id="about">
+<h2 class="title">About Me</h2>
+<div class="box">
+A passionate engineer working across <b>MERN Web Development, Core Java Systems, Data Analytics & Machine
+Learning.</b> I build scalable backend logic, dashboards, model-based insights & real products.
+</div>
+</section>
+
+<section class="section" id="education">
+<h2 class="title">Education</h2>
+<div class="box">
+<b>B.E. Information Technology – Amrutvahini College of Engineering (2022–2026)</b><br>
+📌 <b>Overall CGPA: 7.71</b> &nbsp; | &nbsp; ⭐ <b>Current SGPA: 8.67</b><br>
+Focused on Data-driven systems, full-stack development & analytical problem-solving.
+</div>
+</section>
+
+<section class="section" id="stacks">
+<h2 class="title">Project Categories</h2>
+
+<div class="stack-grid">
+  <div class="stack-card"><h3>MERN Development</h3><p>Full-stack Web Apps • Authentication • Node + Mongo</p><a href="mern.html">View MERN Projects →</a></div>
+  <div class="stack-card"><h3>Java Development</h3><p>OOP Systems • SQL • CLI Tools • Swing</p><a href="java.html">View Java Projects →</a></div>
+  <div class="stack-card"><h3>Data & ML Analytics</h3><p>EDA • ML Models • Tableau Dashboards</p><a href="data.html">View Data Projects →</a></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="title">Contact Me</h2>
+
+<p>📩 Email: <b>dhruvvaidya835@gmail.com</b></p>
+<p>📱 Phone: <b>+91 9657625746</b></p>
+
+<div class="social" style="margin-top:20px;">
+  <a href="https://www.linkedin.com/in/dhruvvaidya835" target="_blank">LinkedIn ↗</a>
+  <a href="https://github.com/dhruvvaidya835" target="_blank">GitHub ↗</a>
+</div>
+
+<input placeholder="Your Name">
+<input placeholder="Email Address">
+<textarea placeholder="Message"></textarea>
+<button>Send Message</button>
+</section>
+
+<footer>© 2025 Dhruv Vaidya — Portfolio Homepage</footer>
+
+</body>
+</html>

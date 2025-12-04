@@ -1,0 +1,108 @@
+/* ------------------------------
+   GLOBAL STYLES – Mobile First
+------------------------------ */
+
+body{
+    margin:0;
+    font-family: Poppins, sans-serif;
+    background:#0b0f19;
+    color:white;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:14px 22px;
+    background:#111729;
+    position:sticky;
+    top:0; z-index:10;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:15px;
+    margin-left:14px;
+}
+nav a:hover{ color:#00e0ff; }
+
+/* MAIN HEADER */
+.hero{
+    padding:40px 18px;
+    text-align:center;
+}
+.hero h1{font-size:28px;font-weight:600;}
+.hero p{color:#b5b9c5;font-size:15px;margin-top:4px;}
+
+/* PROJECT GRID */
+.grid{
+    display:grid;
+    gap:20px;
+    padding:24px;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+}
+
+/* PROJECT CARD */
+.card{
+    background:#141c2f;
+    border-radius:14px;
+    padding:16px;
+    transition:.3s;
+    border:1px solid #273043;
+}
+.card:hover{
+    transform:translateY(-5px);
+    border-color:#00e0ff;
+}
+
+/* TAG */
+.tag{
+    background:#00e0ff1a;
+    border:1px solid #00e0ff;
+    padding:4px 10px;
+    border-radius:100px;
+    color:#00e0ff;
+    font-size:11px;
+}
+
+/* BUTTON */
+.btn{
+    margin-top:10px;
+    display:inline-block;
+    padding:8px 14px;
+    border-radius:8px;
+    background:#00e0ff;
+    color:#000;
+    font-weight:600;
+    text-decoration:none;
+}
+.btn:hover{background:#00bcd4;}
+
+footer{
+    text-align:center;
+    padding:20px;color:#8c96a8;
+    margin-top:32px;
+}
+.back-btn{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  width:max-content;
+  margin:60px auto 80px auto;  /* Centers horizontally on PC too */
+  padding:12px 28px;
+  border-radius:30px;
+  background:linear-gradient(120deg,#00e0ff,#26a4ff);
+  color:#001a22;
+  font-size:16px;
+  font-weight:600;
+  text-decoration:none;
+  box-shadow:0 0 20px #00e0ff99;
+  cursor:pointer;
+  transition:.3s ease;
+}
+.back-btn:hover{
+  transform:scale(1.07);
+  box-shadow:0 0 30px #00e0ffcc;
+}
+
